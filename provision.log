@@ -1,0 +1,8 @@
+========================================
+  User Provisioning Report: 2026-05-23 17:01:08
+========================================
+[OK] Created → User: john | Group: developers | Expiry: 2026-12-31
+[OK] Created → User: alice | Group: sysadmin | Expiry: 2026-12-31
+[OK] Created → User: bob | Group: developers | Expiry: 2026-12-31
+
+========================================
